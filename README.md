@@ -77,7 +77,7 @@ For production, build and run the API:
 ```
 npm run api:build
 npm run api:start
-```
+``` 
 
 Set environment variables on the server:
 
